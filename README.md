@@ -2,8 +2,7 @@
 
 💻 Desenvolvedor de Software
 
-🚀 Desenvolvedor com experiência em Flutter,
-Dart, Python e SQL.
+🚀 Desenvolvedor Flutter (Mobile)
 
 📚 Sempre aprendendo e explorando novas
 tecnologias e possibilidades.
